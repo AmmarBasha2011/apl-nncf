@@ -1,20 +1,20 @@
 {
-  "name": "nncf",
-  "package": "nncf",
-  "version": "1.0.0",
-  "title": "مكتبة nncf — مكتبة nncf للغة APL للغة APL",
-  "description": "مكتبة nncf للغة APL. كلمات عربية للغة APL تلف حزمة nncf.",
-  "entry": "nncf_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "nncf"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "nncf"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-nncf"
+ "name": "nncf",
+ "package": "nncf",
+ "version": "1.0.0",
+ "title": "مكتبة nncf للغة APL",
+ "description": "مكتبة nncf للغة APL. كلمات عربية للغة APL تلف حزمة nncf.",
+ "entry": "nncf_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "nncf"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "nncf"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-nncf"
 }
